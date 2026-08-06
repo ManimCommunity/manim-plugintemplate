@@ -20,7 +20,7 @@ The only requirement of your preferred build system is that it specifies
 the `manim.plugins` [entry
 point](https://packaging.python.org/specifications/entry-points/).
 
-> **note**
+> [!NOTE]
 >
 > The plugin naming convention is to add the prefix `manim-`. This
 > allows users to easily search for plugins on organizations like PyPi,
@@ -42,7 +42,7 @@ To create a Python project suitable for poetry, run:
 poetry new --src manim-YourPluginName 
 ```
 
-> **note**
+> [!NOTE]
 >
 > `--src` is both optional and recomended in order to create a src
 > directory where all of your plugin code should live.
@@ -95,7 +95,7 @@ follows](https://python-poetry.org/docs/pyproject/#plugins):
 "manim_yourpluginname" = "module:object.attr"
 ```
 
-> **note**
+> [!NOTE]
 >
 > The left hand side represents the entry point name which should be
 > unique among other plugin names. This is the internal name Manim will
